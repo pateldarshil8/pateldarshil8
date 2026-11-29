@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-11-30",
       "level": 0,
       "count": 0
@@ -1852,14 +1817,19 @@
     },
     {
       "date": "2026-11-28",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "level": 2,
+      "count": 8
     }
   ],
   "stats": {
     "username": "pateldarshil8",
-    "total_contributions": 438,
-    "current_streak": 0,
+    "total_contributions": 447,
+    "current_streak": 59,
     "longest_streak": 64,
     "best_day": {
       "date": "2026-11-12",
@@ -1879,8 +1849,8 @@
       "2026-08": 62,
       "2026-09": 30,
       "2026-10": 154,
-      "2026-11": 172
+      "2026-11": 181
     },
-    "generated_at": "2026-11-28T15:28:44.868139Z"
+    "generated_at": "2026-11-29T15:30:05.665641Z"
   }
 }
